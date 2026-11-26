@@ -1,0 +1,2 @@
+# Minor Project - Agentic AI Task Automation
+# No external packages required.
